@@ -1,0 +1,56 @@
+:root{--bg:#09090d;--panel:#15151c;--line:#302d34;--gold:#d5ad63;--muted:#99919a;--white:#f4f0e9}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#38242b,#111016 45%,#08080b 80%);color:var(--white);font-family:Cairo,sans-serif}.stars{position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:75px 75px}.topbar{height:76px;border-bottom:1px solid #ffffff14;display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100% - 1100px)/2),20px);position:relative}.brand{display:flex;align-items:center;gap:12px}.brand b{font:800 18px Cinzel;letter-spacing:2px}.brand small{display:block;font:600 9px Cinzel;letter-spacing:2px;color:var(--gold)}.moon{font-size:34px;color:var(--gold)}.live{font-size:10px;letter-spacing:1.5px;color:#aaa}.live i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#83b58c;margin-left:7px}.wrap{max-width:1050px;margin:auto;padding:40px 20px;position:relative}.hero{text-align:center;padding:55px 0}.eyebrow{font:700 10px Cinzel;letter-spacing:3px;color:var(--gold)}h1{font-size:clamp(42px,8vw,76px);line-height:1.35;margin:17px 0;font-weight:900}h1 em{font-style:normal;color:var(--gold)}.hero p{color:#b5afb5;max-width:480px;margin:0 auto 30px}.home-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{border:1px solid transparent;border-radius:9px;padding:13px 24px;font:700 14px Cairo;cursor:pointer}.primary{background:linear-gradient(120deg,#c69a50,#e4c17d);color:#19130c}.ghost{background:#ffffff08;border-color:#ffffff24;color:white}.gold-btn{background:#3a2c1c;border-color:#8b6837;color:#f2d59e;margin-top:10px}.full{width:100%;margin-top:14px}.ornament{color:#9a7541;letter-spacing:7px;margin-top:50px}.panel{background:linear-gradient(145deg,#191920,#101015);border:1px solid var(--line);border-radius:15px;padding:24px;box-shadow:0 20px 60px #0005}.hidden{display:none!important}.panel-head,.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.panel h2{font-size:25px;margin:4px 0}.xbtn{border:0;background:none;color:#aaa;font-size:28px}label{display:block;color:#c6c0c6;font-size:13px;margin:14px 0 6px}input{width:100%;border:1px solid #35333a;background:#0d0d12;color:white;border-radius:8px;padding:12px;font:600 14px Cairo;outline:none}input:focus{border-color:var(--gold)}#createPanel,#joinPanel{max-width:470px;margin:auto}.code-input{text-transform:uppercase;letter-spacing:5px;text-align:center;font:700 22px Cinzel}.room-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.room-head strong{color:var(--gold);font:700 22px Cinzel}.room-count{text-align:center;background:#ffffff08;padding:8px 17px;border-radius:10px}.room-count b{font-size:22px;color:var(--gold)}.room-count small{color:var(--muted);font-size:11px;margin-right:5px}.room-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:16px}.section-title h3{font-size:17px;margin:0}.pill{font-size:10px;padding:4px 10px;border-radius:30px;background:#ffffff10;color:#c7c0c5}.gold{color:var(--gold)}.players-list{display:grid;gap:8px;min-height:90px}.player{background:#ffffff08;padding:10px;border-radius:8px}.empty{color:#777;text-align:center;padding:25px}.share-code{border-top:1px solid var(--line);margin-top:18px;padding-top:14px;display:flex;align-items:center;gap:10px}.share-code span{font-size:12px;color:var(--muted)}.share-code b{font:700 17px Cinzel;color:var(--gold);margin-right:auto}.copy-btn{background:#ffffff12;color:white;border:1px solid #ffffff20;border-radius:6px;padding:6px 12px}.qr-share{display:flex;align-items:center;flex-direction:column;gap:8px;margin-top:18px}.qr-share small,.hint{color:var(--muted);font-size:11px}.roles-head{display:flex;justify-content:space-between;color:#888;font-size:11px;padding:12px 3px 7px;border-bottom:1px solid var(--line)}.role-group-title{font:700 12px Cinzel,Cairo;color:var(--gold);padding:14px 4px 7px;border-bottom:1px solid #ffffff16}.role-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 4px;border-bottom:1px solid #ffffff08}.role-name{display:flex;flex-direction:column}.role-name b{font-size:12px;direction:ltr;text-align:right}.role-name small{font-size:10px;color:#89818a}.role-row input{width:65px;padding:6px;text-align:center}.role-total{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;margin-top:10px;font-size:13px}.role-total b{color:var(--gold)}.waiting-card{text-align:center;min-height:240px}.waiting-moon{font-size:50px;color:var(--gold)}.private-card{max-width:570px;margin:30px auto;text-align:center;padding:42px 25px;border-radius:18px;border:1px solid #755c36;background:radial-gradient(ellipse at 50% 0,#49352b,#17151a 55%,#101015);box-shadow:0 20px 80px #0008}.seal{font-size:52px;color:var(--gold);margin:20px}.private-card>p{color:#b6adb3}.private-card h2{font-size:clamp(35px,8vw,58px);color:var(--gold);margin:4px 0 10px;direction:ltr}.private-card #myRoleArabic{color:#e5d1aa;font-size:19px;margin-bottom:22px}.wolf-info{background:#6d252b33;border:1px solid #9c454b;border-radius:10px;padding:15px;margin:20px auto;max-width:350px}.wolf-info span{font-size:24px}.wolf-info b{display:block}.wolf-info div{color:#f2c6c6}.secret-note{font-size:11px!important;color:#8f858d!important}.assignments{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:15px 0}.assignment{display:flex;justify-content:space-between;gap:10px;background:#ffffff08;padding:10px;border-radius:8px;font-size:12px}.assignment b{color:var(--gold)}footer{text-align:center;color:#605b62;font:10px Cinzel;letter-spacing:2px;padding:35px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#2b2525;border:1px solid #6d5140;padding:11px 20px;border-radius:9px;z-index:10;font-size:13px;white-space:nowrap}.scanner-head{display:flex;justify-content:space-between;margin-top:14px;font-size:12px;color:var(--gold)}#qrReader{margin-top:10px}#qrCode{background:white;padding:8px;border-radius:8px}
+@media(max-width:760px){.wrap{padding:25px 14px}.hero{padding:40px 0}.room-grid{grid-template-columns:1fr}.topbar{padding:0 16px}.assignments{grid-template-columns:1fr}.panel{padding:18px}}
+
+/* V3 — collectible secret-role cards */
+.private-card{
+  position:relative;overflow:hidden;isolation:isolate;
+  border:1px solid #b18b50;
+  background:
+    radial-gradient(ellipse at 50% 18%,#5b3a35 0%,#211920 42%,#101015 78%);
+  outline:1px solid #725333;outline-offset:-9px;
+  min-height:390px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+}
+.private-card:before,.private-card:after{
+  content:"✦";position:absolute;color:#c5a16a;opacity:.55;font-size:24px;z-index:-1
+}
+.private-card:before{top:24px;right:27px}.private-card:after{bottom:24px;left:27px}
+.private-card .eyebrow{margin-top:8px}
+.private-card .seal{
+  width:82px;height:82px;border:1px solid #b38b54;border-radius:50%;
+  display:grid;place-items:center;background:#100e13aa;
+  box-shadow:0 0 35px #c39a4b22;margin:24px auto 12px
+}
+.private-card h2{
+  border-top:1px solid #987448;border-bottom:1px solid #987448;
+  padding:13px 18px;margin:12px 0;max-width:100%;
+  text-shadow:0 2px 20px #000;letter-spacing:1px
+}
+.private-card #myRoleArabic{font-size:23px;font-weight:800}
+.private-card .secret-note{margin-top:24px}
+.assignment{
+  min-height:76px;align-items:center;padding:13px 14px;
+  border:1px solid #5a4936;
+  background:linear-gradient(135deg,#242027,#141319);
+}
+.assignment span{font-weight:800}
+.assignment b{max-width:65%;text-align:left;direction:rtl;line-height:1.6}
+.role-card-label{
+  font:700 9px Cinzel;letter-spacing:2px;color:#a98b60;
+  display:block;margin-bottom:5px
+}
+
+/* Crimson village-at-night atmosphere and role artwork */
+:root{--gold:#d5ad70;--line:#57363b;--white:#f7edf0;--muted:#a99aa0}
+body{background:radial-gradient(ellipse at 50% -15%,#672b35,#21151b 48%,#09080c 85%)}
+.topbar{border-bottom-color:#8d3b472e}.live{font-family:Cairo,sans-serif;letter-spacing:.5px;color:#f0c9c9;font-weight:800}
+.hero h1 em{color:#e7a0a5;text-shadow:0 0 28px #9d263c66}.primary{background:linear-gradient(120deg,#9d2939,#d65b63);color:#fff;border-color:#ef9a9d}.panel{border-color:#673640;background:linear-gradient(145deg,#261a20,#120f14)}
+.role-art{width:min(250px,70vw);height:210px;margin:18px auto 24px;border:2px solid #bd8b5a;border-radius:18px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 42%,#553b31,#21171c 65%,#100d12);box-shadow:0 0 35px #0009,inset 0 0 35px #0008}
+.role-art:before,.role-art:after{content:"";position:absolute;inset:12px;border:1px solid #c79a654d;border-radius:12px;pointer-events:none}
+.role-art:after{inset:auto 25% 18px;height:2px;background:linear-gradient(90deg,transparent,#d7ae76,transparent)}
+.role-art span{font-size:94px;filter:drop-shadow(0 12px 12px #000b);position:relative;z-index:1}
+.role-art.wolves{border-color:#e05a63;background:radial-gradient(circle at 50% 42%,#8a2633,#32141d 62%,#100d12);box-shadow:0 0 40px #a51e3555,inset 0 0 30px #0009}
+.role-art.independent{border-color:#9d7ac5;background:radial-gradient(circle at 50% 42%,#4e3567,#21182c 65%,#100d12)}
+.role-art.special{border-color:#9a9a9a;background:radial-gradient(circle at 50% 42%,#46434a,#19171c 65%,#100d12)}
+.player{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid #ffffff0c}.kick-btn{border:1px solid #a8424c;background:#63212b;color:#ffe8e9;border-radius:7px;padding:5px 12px;font:700 11px Cairo;cursor:pointer}.kick-btn:hover{background:#a52f40}
+.assignment{border-color:#743b43;background:linear-gradient(135deg,#352027,#171319);align-items:center}.mini-role-art{font-size:27px;min-width:38px;text-align:center;filter:drop-shadow(0 3px 5px #000)}
